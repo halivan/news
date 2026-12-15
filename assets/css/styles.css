@@ -126,8 +126,18 @@ figure, p, ul {
 
 .page-title {
   align-self: center;
-  font-size: 27px;
+  font-size: 25px;
   color: white; }
+
+@media (max-width: 410px) {
+  .main-header {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+
+  .page-title {
+    text-align: center;
+  }
+}
 
 .toggle-radio-btn {
   justify-self: end;
@@ -375,11 +385,11 @@ figure, p, ul {
 #radio-station-list {
   margin-top: 0;
   width: 100%;
-  padding: 15px 0; }
+  padding: 7px 0; }
 
 .radio-station {
   height: 110px;
-  margin-bottom: 15px;
+  margin-bottom: 7px;
   padding-top: 20px;
   background-color: #f5f5f5;
   border-radius: 5px;
